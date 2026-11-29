@@ -24,7 +24,7 @@ showdate,showyear,exclude,position,transition,set,isjam,isreprise,gap,tourname,t
 1987-02-13,1987,0,14,1,2,2,0,22,1987 Tour,1987,Dave's Energy Guide,DEG,1,Johnson State College,Johnson,VT,USA,","
 1987-02-13,1987,0,15,1,2,2,0,4,1987 Tour,1987,Fluffhead,,1,Johnson State College,Johnson,VT,USA,","
 1987-02-13,1987,0,16,6,2,2,0,10,1987 Tour,1987,Harry Hood,Hood,1,Johnson State College,Johnson,VT,USA,
-1987-02-21,1987,0,1,4,1,0,0,0,1987 Tour,1987,Why Don't You Love Me?,,0,"Slade Hall, University of Vermont",Burlington,VT,USA,
+1987-02-21,1987,0,1,4,1,0,0,0,1987 Tour,1987,Why Don't You Love Me,,0,"Slade Hall, University of Vermont",Burlington,VT,USA,
 1987-02-21,1987,0,2,1,2,0,0,1,1987 Tour,1987,Fluffhead,,1,"Slade Hall, University of Vermont",Burlington,VT,USA,","
 1987-02-21,1987,0,3,1,2,0,0,35,1987 Tour,1987,Fire,,0,"Slade Hall, University of Vermont",Burlington,VT,USA,","
 1987-02-21,1987,0,4,1,2,0,0,1,1987 Tour,1987,Suzy Greenberg,Suzy,1,"Slade Hall, University of Vermont",Burlington,VT,USA,","
@@ -69,7 +69,7 @@ showdate,showyear,exclude,position,transition,set,isjam,isreprise,gap,tourname,t
 1987-03-23,1987,0,10,3,2,0,0,0,1987 Tour,1987,Ride Captain Ride,,0,Nectar's,Burlington,VT,USA,->
 1987-03-23,1987,0,11,1,2,0,0,4,1987 Tour,1987,Dave's Energy Guide,DEG,1,Nectar's,Burlington,VT,USA,","
 1987-03-23,1987,0,12,1,2,0,0,2,1987 Tour,1987,Corinna,,0,Nectar's,Burlington,VT,USA,","
-1987-03-23,1987,0,13,2,2,0,0,3,1987 Tour,1987,Why Don't You Love Me?,,0,Nectar's,Burlington,VT,USA,>
+1987-03-23,1987,0,13,2,2,0,0,3,1987 Tour,1987,Why Don't You Love Me,,0,Nectar's,Burlington,VT,USA,>
 1987-03-23,1987,0,14,1,2,0,0,3,1987 Tour,1987,Camel Walk,,1,Nectar's,Burlington,VT,USA,","
 1987-03-23,1987,0,15,1,2,0,0,2,1987 Tour,1987,Golgi Apparatus,Golgi,1,Nectar's,Burlington,VT,USA,","
 1987-03-23,1987,0,16,6,2,0,0,3,1987 Tour,1987,"Swing Low, Sweet Chariot",,0,Nectar's,Burlington,VT,USA,
