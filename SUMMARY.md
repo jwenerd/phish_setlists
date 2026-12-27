@@ -1,6 +1,6 @@
 # Phish Setlist Summary
  
-*Generated on 2026-12-20*
+*Generated on 2026-12-27*
  
 ## Fun with Stats
 
@@ -79,16 +79,16 @@ Most common show opener: Buried Alive (13 times)
 Most common encore: A Life Beyond The Dream (17 times)
 
  
-### Past 10 Years (387 Shows)
-387 shows across 88 venues
+### Past 10 Years (385 Shows)
+385 shows across 88 venues
 
-7246 total songs played
+7202 total songs played
 
-Number of unique songs played: 445
+Number of unique songs played: 443
 
 110 songs were played exactly once
 
-Bust-outs (Gap > 50): 404
+Bust-outs (Gap > 50): 395
 
 Most common show opener: Buried Alive (18 times)
 
@@ -172,20 +172,20 @@ Most common encore: A Life Beyond The Dream (22 times)
 | Free               |             48 |
 | Sigma Oasis        |             46 |
  
-### Past 10 Years (387 Shows)
+### Past 10 Years (385 Shows)
  
 | Song               |   Times Played |
 |:-------------------|---------------:|
 | Tweezer            |            102 |
 | Ghost              |             89 |
-| Chalk Dust Torture |             85 |
-| Harry Hood         |             85 |
+| Chalk Dust Torture |             84 |
+| Harry Hood         |             84 |
 | Blaze On           |             83 |
 | Sand               |             83 |
 | Everything's Right |             82 |
-| Free               |             80 |
+| Free               |             79 |
 | Carini             |             78 |
-| 46 Days            |             76 |
+| Down with Disease  |             75 |
  
 ## Newest Songs (Debuts Past 2 Years - 95 Shows)
  
@@ -233,13 +233,13 @@ Most common encore: A Life Beyond The Dream (22 times)
  
 ### The Marathons (Most Unique Songs - Past 10 Years)
  
-| Date       | Venue                     | City             | State   |   Unique Songs |
-|:-----------|:--------------------------|:-----------------|:--------|---------------:|
-| 2022-12-31 | Madison Square Garden     | New York         | NY      |             31 |
-| 2023-12-31 | Madison Square Garden     | New York         | NY      |             30 |
-| 2024-12-31 | Madison Square Garden     | New York         | NY      |             29 |
-| 2018-12-31 | Madison Square Garden     | New York         | NY      |             28 |
-| 2019-12-08 | North Charleston Coliseum | North Charleston | SC      |             28 |
+| Date       | Venue                  | City      | State   |   Unique Songs |
+|:-----------|:-----------------------|:----------|:--------|---------------:|
+| 2022-12-31 | Madison Square Garden  | New York  | NY      |             31 |
+| 2023-12-31 | Madison Square Garden  | New York  | NY      |             30 |
+| 2024-12-31 | Madison Square Garden  | New York  | NY      |             29 |
+| 2018-10-31 | MGM Grand Garden Arena | Las Vegas | NV      |             28 |
+| 2018-12-31 | Madison Square Garden  | New York  | NY      |             28 |
  
 ## Rarest Songs Played (Past 1 Year - 47 Shows)
  
