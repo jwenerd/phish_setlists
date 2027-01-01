@@ -1,26 +1,26 @@
 # Phish Setlist Summary
  
-*Generated on 2026-12-27*
+*Generated on 2027-01-01*
  
 ## Fun with Stats
 
-### Most Recent Tour: 2026 Fall Tour (8 Shows)
-8 shows across 4 venues
+### Most Recent Tour: 2026/2027 NYE Run (2 Shows)
+2 shows across 1 venues
 
-137 total songs played
+42 total songs played
 
-Number of unique songs played: 109
+Number of unique songs played: 42
 
-84 songs were played exactly once
+42 songs were played exactly once
 
-Bust-outs (Gap > 50): 5
+Bust-outs (Gap > 50): 0
 
-### Past 6 Months (29 Shows)
-29 shows across 13 venues
+### Past 6 Months (31 Shows)
+31 shows across 13 venues
 
-504 total songs played
+546 total songs played
 
-Number of unique songs played: 199
+Number of unique songs played: 201
 
 83 songs were played exactly once
 
@@ -31,48 +31,48 @@ Most common show opener: David Bowie (2 times)
 Most common encore: Wading in the Velvet Sea (3 times)
 
  
-### Past 1 Year (47 Shows)
-47 shows across 15 venues
+### Past 1 Year (45 Shows)
+45 shows across 15 venues
 
-818 total songs played
+778 total songs played
 
-Number of unique songs played: 234
+Number of unique songs played: 231
 
-81 songs were played exactly once
+79 songs were played exactly once
 
-Bust-outs (Gap > 50): 64
+Bust-outs (Gap > 50): 61
 
-Most common show opener: Buried Alive (4 times)
+Most common show opener: Buried Alive (3 times)
 
 Most common encore: Wading in the Velvet Sea (4 times)
 
  
-### Past 2 Years (95 Shows)
-95 shows across 33 venues
+### Past 2 Years (93 Shows)
+93 shows across 33 venues
 
-1685 total songs played
+1640 total songs played
 
-Number of unique songs played: 278
+Number of unique songs played: 272
 
-84 songs were played exactly once
+78 songs were played exactly once
 
-Bust-outs (Gap > 50): 118
+Bust-outs (Gap > 50): 110
 
 Most common show opener: Buried Alive (8 times)
 
-Most common encore: A Life Beyond The Dream (6 times)
+Most common encore: A Life Beyond The Dream (5 times)
 
  
-### Past 5 Years (233 Shows)
-233 shows across 59 venues
+### Past 5 Years (234 Shows)
+234 shows across 58 venues
 
-4196 total songs played
+4188 total songs played
 
-Number of unique songs played: 352
+Number of unique songs played: 351
 
-82 songs were played exactly once
+83 songs were played exactly once
 
-Bust-outs (Gap > 50): 251
+Bust-outs (Gap > 50): 247
 
 Most common show opener: Buried Alive (13 times)
 
@@ -82,13 +82,13 @@ Most common encore: A Life Beyond The Dream (17 times)
 ### Past 10 Years (385 Shows)
 385 shows across 88 venues
 
-7202 total songs played
+7195 total songs played
 
 Number of unique songs played: 443
 
-110 songs were played exactly once
+112 songs were played exactly once
 
-Bust-outs (Gap > 50): 395
+Bust-outs (Gap > 50): 392
 
 Most common show opener: Buried Alive (18 times)
 
@@ -97,100 +97,101 @@ Most common encore: A Life Beyond The Dream (22 times)
  
 ## Most Common Songs
 
-### Most Recent Tour: 2026 Fall Tour (8 Shows)
+### Most Recent Tour: 2026/2027 NYE Run (2 Shows)
 
-| Song                       |   Times Played |
-|:---------------------------|---------------:|
-| Tweezer                    |              5 |
-| Fuego                      |              2 |
-| Slave to the Traffic Light |              2 |
-| Ghost                      |              2 |
-| Down with Disease          |              2 |
-| Alumni Blues               |              2 |
-| Sand                       |              2 |
-| Everything's Right         |              2 |
-| Chalk Dust Torture         |              2 |
-| Mike's Song                |              2 |
+| Song               |   Times Played |
+|:-------------------|---------------:|
+| Stash              |              1 |
+| Buried Alive       |              1 |
+| AC/DC Bag          |              1 |
+| Dinner and a Movie |              1 |
+| Fuego              |              1 |
+| Letting Go         |              1 |
+| Divided Sky        |              1 |
+| Wolfman's Brother  |              1 |
+| Sigma Oasis        |              1 |
+| Simple             |              1 |
 
-### Past 6 Months (29 Shows)
+### Past 6 Months (31 Shows)
  
-| Song                 |   Times Played |
-|:---------------------|---------------:|
-| Tweezer              |             17 |
-| Ghost                |              7 |
-| Free                 |              7 |
-| Character Zero       |              7 |
-| Run Like an Antelope |              7 |
-| Sand                 |              7 |
-| Possum               |              7 |
-| Harry Hood           |              7 |
-| Chalk Dust Torture   |              6 |
-| Fuego                |              6 |
+| Song                    |   Times Played |
+|:------------------------|---------------:|
+| Tweezer                 |             17 |
+| Free                    |              8 |
+| Possum                  |              8 |
+| Chalk Dust Torture      |              7 |
+| Ghost                   |              7 |
+| Character Zero          |              7 |
+| Run Like an Antelope    |              7 |
+| Fuego                   |              7 |
+| Sand                    |              7 |
+| No Men In No Man's Land |              7 |
  
-### Past 1 Year (47 Shows)
+### Past 1 Year (45 Shows)
  
-| Song                 |   Times Played |
-|:---------------------|---------------:|
-| Tweezer              |             19 |
-| Run Like an Antelope |             10 |
-| Carini               |             10 |
-| Character Zero       |             10 |
-| Chalk Dust Torture   |             10 |
-| Ghost                |             10 |
-| Free                 |             10 |
-| Sand                 |             10 |
-| Fuego                |             10 |
-| Harry Hood           |             10 |
+| Song                    |   Times Played |
+|:------------------------|---------------:|
+| Tweezer                 |             18 |
+| Fuego                   |             10 |
+| Free                    |             10 |
+| Sand                    |              9 |
+| Chalk Dust Torture      |              9 |
+| No Men In No Man's Land |              9 |
+| Character Zero          |              9 |
+| Ghost                   |              9 |
+| Run Like an Antelope    |              9 |
+| Blaze On                |              9 |
  
-### Past 2 Years (95 Shows)
+### Past 2 Years (93 Shows)
  
 | Song               |   Times Played |
 |:-------------------|---------------:|
-| Tweezer            |             31 |
-| Harry Hood         |             22 |
-| Tweezer Reprise    |             22 |
-| Carini             |             21 |
+| Tweezer            |             30 |
+| Harry Hood         |             21 |
 | Chalk Dust Torture |             21 |
-| Ghost              |             20 |
-| Sand               |             20 |
-| Fuego              |             19 |
-| Possum             |             19 |
+| Tweezer Reprise    |             21 |
+| Carini             |             20 |
+| Sand               |             19 |
+| Ghost              |             19 |
 | Everything's Right |             19 |
+| Possum             |             19 |
+| Fuego              |             19 |
  
-### Past 5 Years (233 Shows)
+### Past 5 Years (234 Shows)
  
 | Song               |   Times Played |
 |:-------------------|---------------:|
 | Tweezer            |             67 |
-| Ghost              |             55 |
-| Harry Hood         |             53 |
-| Chalk Dust Torture |             52 |
+| Ghost              |             53 |
+| Chalk Dust Torture |             53 |
 | Sand               |             51 |
-| Down with Disease  |             50 |
-| Everything's Right |             50 |
-| Blaze On           |             49 |
-| Free               |             48 |
-| Sigma Oasis        |             46 |
+| Harry Hood         |             51 |
+| Down with Disease  |             48 |
+| Blaze On           |             48 |
+| Free               |             47 |
+| Everything's Right |             47 |
+| Carini             |             46 |
  
 ### Past 10 Years (385 Shows)
  
 | Song               |   Times Played |
 |:-------------------|---------------:|
-| Tweezer            |            102 |
-| Ghost              |             89 |
-| Chalk Dust Torture |             84 |
+| Tweezer            |            101 |
+| Ghost              |             88 |
+| Chalk Dust Torture |             85 |
 | Harry Hood         |             84 |
 | Blaze On           |             83 |
-| Sand               |             83 |
-| Everything's Right |             82 |
-| Free               |             79 |
-| Carini             |             78 |
+| Everything's Right |             83 |
+| Sand               |             82 |
+| Free               |             80 |
+| Carini             |             77 |
 | Down with Disease  |             75 |
  
-## Newest Songs (Debuts Past 2 Years - 95 Shows)
+## Newest Songs (Debuts Past 2 Years - 93 Shows)
  
 | Song              | Debut Date   |   Times Played |
 |:------------------|:-------------|---------------:|
+| Letting Go        | 2026-12-30   |              1 |
 | Dark Puddle       | 2026-04-23   |              1 |
 | Brief Time        | 2026-04-17   |              1 |
 | Simeon            | 2026-01-30   |              1 |
@@ -199,7 +200,7 @@ Most common encore: A Life Beyond The Dream (22 times)
 | Cream             | 2025-12-31   |              2 |
 | Sincere           | 2025-12-31   |              1 |
  
-## Notable Shows with Variety (Past 5 Years - 233 Shows)
+## Notable Shows with Variety (Past 5 Years - 234 Shows)
  
 ### The 'Bust-Out' Shows (Highest Avg Gap - Past 5 Years)
  
@@ -241,7 +242,7 @@ Most common encore: A Life Beyond The Dream (22 times)
 | 2018-10-31 | MGM Grand Garden Arena | Las Vegas | NV      |             28 |
 | 2018-12-31 | Madison Square Garden  | New York  | NY      |             28 |
  
-## Rarest Songs Played (Past 1 Year - 47 Shows)
+## Rarest Songs Played (Past 1 Year - 45 Shows)
  
 | Song                  | Date Played   |   Gap |
 |:----------------------|:--------------|------:|

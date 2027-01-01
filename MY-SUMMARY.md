@@ -1,6 +1,6 @@
 # Personal Phish Stats Summary
 
-*Generated on 2026-12-27 based on `128` attended shows.*
+*Generated on 2027-01-01 based on `128` attended shows.*
 
 ---
 
@@ -10,7 +10,7 @@
 - **First Show:** 2003-07-29 (Post-Gazette Pavilion at Star Lake, Burgettstown, PA)
 - **Latest Show:** 2026-09-06 (Dick's Sporting Goods Park, Commerce City, CO)
 - **Total Song Performances Heard:** 2577 (~20.1 songs/show)
-- **Unique Songs Heard:** 365 (37.8% of Phish's lifetime catalog of 965 songs)
+- **Unique Songs Heard:** 365 (37.8% of Phish's lifetime catalog of 966 songs)
 - **Songs Seen Only Once:** 115
 - **Originals vs Covers:** 1906 originals (74.0%) / 671 covers (26.0%)
 - **Geographic Footprint:** 39 venues across 32 cities and 15 US states/regions
@@ -25,16 +25,16 @@
 |      1 | Tweezer                        |           43 | 33.6%        |              487 |
 |      2 | Harry Hood                     |           36 | 28.1%        |              456 |
 |      3 | Tweezer Reprise                |           35 | 27.3%        |              349 |
-|      4 | Wolfman's Brother              |           31 | 24.2%        |              258 |
-|      5 | Chalk Dust Torture             |           31 | 24.2%        |              540 |
+|      4 | Wolfman's Brother              |           31 | 24.2%        |              259 |
+|      5 | Chalk Dust Torture             |           31 | 24.2%        |              541 |
 |      6 | Run Like an Antelope           |           31 | 24.2%        |              515 |
 |      7 | Ghost                          |           30 | 23.4%        |              245 |
-|      8 | Also Sprach Zarathustra        |           29 | 22.7%        |              283 |
-|      9 | The Moma Dance                 |           28 | 21.9%        |              219 |
+|      8 | Also Sprach Zarathustra        |           29 | 22.7%        |              284 |
+|      9 | The Moma Dance                 |           28 | 21.9%        |              220 |
 |     10 | 46 Days                        |           28 | 21.9%        |              164 |
-|     11 | You Enjoy Myself               |           27 | 21.1%        |              660 |
+|     11 | You Enjoy Myself               |           27 | 21.1%        |              661 |
 |     12 | Down with Disease              |           27 | 21.1%        |              349 |
-|     13 | Free                           |           27 | 21.1%        |              249 |
+|     13 | Free                           |           27 | 21.1%        |              250 |
 |     14 | Twist                          |           26 | 20.3%        |              199 |
 |     15 | Bathtub Gin                    |           26 | 20.3%        |              327 |
 |     16 | Light                          |           26 | 20.3%        |              142 |
@@ -44,9 +44,9 @@
 |     20 | Backwards Down the Number Line |           25 | 19.5%        |              154 |
 |     21 | Piper                          |           24 | 18.8%        |              215 |
 |     22 | David Bowie                    |           23 | 18.0%        |              516 |
-|     23 | Possum                         |           23 | 18.0%        |              596 |
-|     24 | Stash                          |           22 | 17.2%        |              474 |
-|     25 | Tube                           |           22 | 17.2%        |              214 |
+|     23 | Possum                         |           23 | 18.0%        |              597 |
+|     24 | Stash                          |           22 | 17.2%        |              475 |
+|     25 | Tube                           |           22 | 17.2%        |              215 |
 
 ### Top 15 Set 1 Songs
 |   Rank | Song              |   Times Seen | % of Shows   |
